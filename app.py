@@ -418,7 +418,6 @@ def main():
         st.link_button(
             "Add to Chrome",
             url="https://chromewebstore.google.com/detail/gmamgipckkcahmnmcoejpcmcicmcdenk",
-            use_container_width=False
         )
     
     else:
