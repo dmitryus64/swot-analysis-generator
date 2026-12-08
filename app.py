@@ -411,7 +411,16 @@ def main():
 
         # --- Rating block after recommendations table ---
         show_rating_block()
+        
+        # --- Add to Chrome block ---
+        st.markdown("### Add to Chrome — use it in one click")
 
+        st.link_button(
+            "Add to Chrome",
+            url="https://chromewebstore.google.com/detail/gmamgipckkcahmnmcoejpcmcicmcdenk",
+            use_container_width=False
+        )
+    
     else:
         st.info("Add some factors to see the results of the analysis.")
 
@@ -442,4 +451,3 @@ def show_rating_block():
 
 if __name__ == "__main__":
     main()
-
